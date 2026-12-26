@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: atlantik\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:49+0000\n"
-"PO-Revision-Date: 2026-12-20 13:07+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -103,7 +103,7 @@ msgstr "Informācija"
 #: client/atlantik.cpp:803
 #, kde-format
 msgid "It is your turn now."
-msgstr "Tagad ir Jūsu gājiens."
+msgstr "Tagad ir jūsu gājiens."
 
 #: client/atlantik.cpp:919
 #, kde-format
@@ -112,7 +112,7 @@ msgid ""
 "Atlantik? If you do, you forfeit the game."
 msgstr ""
 "Jūs pašlaik piedalāties aktīvā spēlē. Vai tiešām vēlaties aizvērt Atlantik? "
-"Ja to darīsiet, Jūs zaudēsiet spēli."
+"Ja to darīsiet, jūs zaudēsiet spēli."
 
 #: client/atlantik.cpp:919
 #, kde-format
@@ -131,7 +131,7 @@ msgid ""
 "If you do, you forfeit the game."
 msgstr ""
 "Jūs pašlaik piedalāties aktīvā spēlē. Vai tiešām vēlaties to pamest? Ja to "
-"darīsiet, Jūs zaudēsiet spēli."
+"darīsiet, jūs zaudēsiet spēli."
 
 #: client/atlantik.cpp:952
 #, kde-format
@@ -909,4 +909,4 @@ msgstr "Darījuma piedāvājums tika noraidīts."
 #: libatlantikui/trade_widget.cpp:495
 #, kde-format
 msgid "Remove From Trade"
-msgstr "Izņemt no darījuma"
+msgstr "Noņemt no darījuma"
